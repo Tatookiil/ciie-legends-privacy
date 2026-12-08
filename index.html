@@ -12,27 +12,44 @@ h1{font-size:1.6em;margin-bottom:.2em}h2{font-size:1.15em;margin-top:1.8em}
 </head>
 <body>
 <h1>Ciie Legends – Politique de confidentialité</h1>
-<p class="date">Dernière mise à jour : 7 décembre 2026</p>
+<p class="date">Dernière mise à jour : 8 décembre 2026</p>
 
 <p>Cette politique décrit les données traitées par le jeu mobile <strong>Ciie Legends</strong> (package Android <code>com.ciielegends.game</code>).</p>
 
-<h2>Données personnelles</h2>
-<p>Ciie Legends <strong>ne collecte, ne transmet et ne partage aucune donnée personnelle</strong>. Le jeu ne demande ni compte, ni nom, ni adresse e-mail, ni localisation, ni contacts, ni photos, ni identifiant publicitaire.</p>
+<h2>En bref</h2>
+<p>Nous (le développeur) ne collectons aucune donnée personnelle et n'avons aucun serveur. Le jeu propose des <strong>publicités vidéo avec récompense, uniquement à votre demande</strong> (aucune publicité imposée). Ces publicités sont fournies par <strong>Google AdMob</strong>, qui collecte certaines données de l'appareil comme décrit ci-dessous, selon votre consentement.</p>
 
 <h2>Données enregistrées sur l'appareil</h2>
-<p>Votre progression (héros, équipement, monnaies du jeu, chapitres, réglages) est enregistrée <strong>uniquement sur votre appareil</strong>, dans l'espace privé de l'application. Elle n'est jamais envoyée à nos serveurs (le jeu n'en utilise pas).</p>
+<p>Votre progression (héros, équipement, monnaies du jeu, chapitres, réglages, compteurs quotidiens des récompenses publicitaires) est enregistrée <strong>uniquement sur votre appareil</strong>, dans l'espace privé de l'application. Elle n'est jamais envoyée à nos serveurs (le jeu n'en utilise pas).</p>
 <p>Si la sauvegarde Android est activée sur votre appareil, Android peut inclure ces fichiers dans la sauvegarde de votre compte Google (service fourni et géré par Google).</p>
 
-<h2>Publicité, statistiques, réseau</h2>
-<p>Le jeu ne contient <strong>aucune publicité</strong>, <strong>aucun outil de statistiques ou de suivi</strong> et aucun service de rapport de plantage en ligne. Le jeu fonctionne sans connexion ; il n'envoie aucune donnée sur Internet.</p>
+<h2>Publicités (Google AdMob)</h2>
+<p>Le jeu intègre le SDK Google Mobile Ads (Google AdMob) pour afficher des vidéos avec récompense que vous choisissez de regarder (par exemple : revivre, doubler l'or, coffre gratuit). Il n'y a ni bannière, ni publicité au lancement, ni publicité imposée. Refuser les publicités ne limite pas le jeu.</p>
+<p>Lorsqu'une publicité est demandée, Google collecte et partage automatiquement, à des fins de publicité, de statistiques et de prévention de la fraude :</p>
+<ul>
+<li>l'<strong>adresse IP</strong> (utilisée pour estimer une localisation approximative) ;</li>
+<li>les <strong>interactions avec les publicités</strong> (lancement de l'application, appuis, vidéos vues) ;</li>
+<li>des <strong>informations de diagnostic</strong> (journaux de plantage, temps de lancement, performances) ;</li>
+<li>des <strong>identifiants de l'appareil</strong> : identifiant publicitaire Android, identifiant App Set.</li>
+</ul>
+<p>Ces données sont chiffrées pendant leur transfert. Elles sont traitées par Google conformément aux <a href="https://policies.google.com/privacy">règles de confidentialité de Google</a> et à la page <a href="https://policies.google.com/technologies/partner-sites">« Comment Google utilise les informations des sites ou applications qui utilisent ses services »</a>. Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans les paramètres Android (Confidentialité &gt; Annonces).</p>
+
+<h2>Consentement (RGPD) et préférences</h2>
+<p>Dans l'Espace économique européen, au Royaume-Uni et en Suisse, le jeu affiche au démarrage le message de consentement de Google (User Messaging Platform). Vous pouvez accepter, refuser ou fermer en refusant ; vous pouvez continuer à jouer normalement dans tous les cas. En cas de refus, seules des publicités non personnalisées ou limitées peuvent être proposées, ou aucune. Vous pouvez modifier votre choix à tout moment : <strong>Paramètres &gt; Préférences de confidentialité</strong>.</p>
+
+<h2>Récompenses</h2>
+<p>Les récompenses obtenues grâce aux publicités sont enregistrées sur votre appareil avec un identifiant de transaction aléatoire (servant uniquement à éviter qu'une récompense soit accordée deux fois). Cet identifiant est transmis à Google avec la publicité pour une éventuelle vérification ; il ne permet pas de vous identifier.</p>
 
 <h2>Services Google Play</h2>
 <p>Lors de l'installation et des mises à jour depuis Google Play, l'application peut effectuer la vérification de licence Google Play. Ces échanges ont lieu entre l'application Google Play et Google ; ils sont régis par les <a href="https://policies.google.com/privacy">règles de confidentialité de Google</a>.</p>
 
 <h2>Autorisations Android</h2>
-<p>Le build Android déclare les autorisations suivantes, aucune ne donnant accès à des données personnelles :</p>
+<p>Le build Android déclare les autorisations suivantes :</p>
 <ul>
-<li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code> : ajoutées par le moteur Unreal Engine et utilisées par les services Google Play (vérification de licence) ; le jeu lui-même n'envoie aucune donnée ;</li>
+<li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code> : chargement des publicités avec récompense (Google AdMob), consentement (Google UMP) et vérification de licence Google Play ;</li>
+<li><code>com.google.android.gms.permission.AD_ID</code> : identifiant publicitaire, ajoutée par le SDK Google Mobile Ads ;</li>
+<li><code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code> : API Privacy Sandbox d'Android, ajoutées par le SDK Google Mobile Ads ;</li>
+<li><code>FOREGROUND_SERVICE</code> : ajoutée par une bibliothèque Google ; le jeu n'exécute aucun service au premier plan ;</li>
 <li><code>WAKE_LOCK</code> : garder l'écran allumé pendant une partie ;</li>
 <li><code>VIBRATE</code> : ajoutée par le moteur, le jeu n'utilise pas les vibrations ;</li>
 <li><code>MODIFY_AUDIO_SETTINGS</code> : lecture du son du jeu ;</li>
@@ -43,10 +60,10 @@ h1{font-size:1.6em;margin-bottom:.2em}h2{font-size:1.15em;margin-top:1.8em}
 <p>La version actuelle ne propose aucun achat avec de l'argent réel. Si des achats intégrés sont ajoutés, ils passeront par Google Play Billing et cette politique sera mise à jour avant leur activation.</p>
 
 <h2>Enfants</h2>
-<p>Le jeu ne collecte aucune donnée, y compris auprès d'enfants.</p>
+<p>Nous ne collectons aucune donnée nous-mêmes, y compris auprès d'enfants. Les demandes de publicité sont configurées selon l'audience déclarée sur Google Play (classification maximale du contenu des annonces, traitement adapté aux mineurs le cas échéant).</p>
 
 <h2>Suppression des données</h2>
-<p>Désinstallez l'application ou effacez ses données (Paramètres Android &gt; Applications &gt; Ciie Legends &gt; Stockage) pour supprimer définitivement la progression enregistrée.</p>
+<p>Désinstallez l'application ou effacez ses données (Paramètres Android &gt; Applications &gt; Ciie Legends &gt; Stockage) pour supprimer définitivement la progression enregistrée. Pour les données traitées par Google, consultez <a href="https://myaccount.google.com/data-and-privacy">vos paramètres Google</a> et réinitialisez l'identifiant publicitaire de l'appareil.</p>
 
 <h2>Modifications et contact</h2>
 <p>Toute modification de cette politique sera publiée sur cette page. Contact : <a href="mailto:tatooverse.contact@gmail.com">tatooverse.contact@gmail.com</a></p>
@@ -54,22 +71,37 @@ h1{font-size:1.6em;margin-bottom:.2em}h2{font-size:1.15em;margin-top:1.8em}
 <hr>
 
 <h1 lang="en">Ciie Legends – Privacy Policy</h1>
-<p class="date">Last updated: December 7, 2026</p>
+<p class="date">Last updated: December 8, 2026</p>
 <div lang="en">
 <p>This policy describes the data handled by the mobile game <strong>Ciie Legends</strong> (Android package <code>com.ciielegends.game</code>).</p>
-<h2>Personal data</h2>
-<p>Ciie Legends <strong>does not collect, transmit or share any personal data</strong>. The game asks for no account, name, email address, location, contacts, photos or advertising ID.</p>
+<h2>Summary</h2>
+<p>We (the developer) do not collect any personal data and run no servers. The game offers <strong>rewarded video ads, only when you ask for them</strong> (no forced ads). These ads are provided by <strong>Google AdMob</strong>, which collects some device data as described below, according to your consent.</p>
 <h2>Data stored on the device</h2>
-<p>Your progress (heroes, gear, in-game currencies, chapters, settings) is stored <strong>only on your device</strong>, in the app's private storage. It is never sent to our servers (the game does not use any).</p>
+<p>Your progress (heroes, gear, in-game currencies, chapters, settings, daily ad reward counters) is stored <strong>only on your device</strong>, in the app's private storage. It is never sent to our servers (the game does not use any).</p>
 <p>If Android backup is enabled on your device, Android may include these files in your Google account backup (a service provided and managed by Google).</p>
-<h2>Advertising, analytics, network</h2>
-<p>The game contains <strong>no advertising</strong>, <strong>no analytics or tracking tools</strong> and no online crash reporting. The game works offline and sends no data over the Internet.</p>
+<h2>Advertising (Google AdMob)</h2>
+<p>The game includes the Google Mobile Ads SDK (Google AdMob) to show rewarded videos that you choose to watch (for example: revive, double gold, free chest). There are no banners, no ads at launch and no forced ads. Declining ads does not limit the game.</p>
+<p>When an ad is requested, Google automatically collects and shares, for advertising, analytics and fraud prevention purposes:</p>
+<ul>
+<li>the <strong>IP address</strong> (used to estimate an approximate location);</li>
+<li><strong>ad interactions</strong> (app launch, taps, video views);</li>
+<li><strong>diagnostic information</strong> (crash logs, launch time, performance);</li>
+<li><strong>device identifiers</strong>: Android advertising ID, App Set ID.</li>
+</ul>
+<p>This data is encrypted in transit. It is processed by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">"How Google uses information from sites or apps that use our services"</a>. You can reset or delete your advertising ID in Android settings (Privacy &gt; Ads).</p>
+<h2>Consent (GDPR) and preferences</h2>
+<p>In the European Economic Area, the UK and Switzerland, the game shows Google's consent message (User Messaging Platform) at launch. You can accept, decline or close while declining; you can keep playing normally in every case. If you decline, only non-personalized or limited ads, or none, may be offered. You can change your choice at any time: <strong>Settings &gt; Privacy preferences</strong>.</p>
+<h2>Rewards</h2>
+<p>Rewards earned through ads are stored on your device with a random transaction ID (used only to prevent a reward from being granted twice). This ID is sent to Google with the ad for possible verification; it does not identify you.</p>
 <h2>Google Play services</h2>
 <p>When installed or updated from Google Play, the app may perform the Google Play licence check. This exchange takes place between the Google Play app and Google and is governed by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 <h2>Android permissions</h2>
-<p>The Android build declares the following permissions, none of which gives access to personal data:</p>
+<p>The Android build declares the following permissions:</p>
 <ul>
-<li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>: added by the Unreal Engine runtime and used by Google Play services (licence check); the game itself sends no data;</li>
+<li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>: loading rewarded ads (Google AdMob), consent (Google UMP) and the Google Play licence check;</li>
+<li><code>com.google.android.gms.permission.AD_ID</code>: advertising ID, added by the Google Mobile Ads SDK;</li>
+<li><code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>: Android Privacy Sandbox APIs, added by the Google Mobile Ads SDK;</li>
+<li><code>FOREGROUND_SERVICE</code>: added by a Google library; the game runs no foreground service;</li>
 <li><code>WAKE_LOCK</code>: keeps the screen on during a run;</li>
 <li><code>VIBRATE</code>: added by the engine, the game does not use vibration;</li>
 <li><code>MODIFY_AUDIO_SETTINGS</code>: game audio playback;</li>
@@ -78,9 +110,9 @@ h1{font-size:1.6em;margin-bottom:.2em}h2{font-size:1.15em;margin-top:1.8em}
 <h2>In-app purchases</h2>
 <p>The current version offers no real-money purchases. If in-app purchases are added, they will use Google Play Billing and this policy will be updated before they are enabled.</p>
 <h2>Children</h2>
-<p>The game does not collect any data, including from children.</p>
+<p>We collect no data ourselves, including from children. Ad requests are configured according to the audience declared on Google Play (maximum ad content rating, treatment suited to minors where applicable).</p>
 <h2>Deleting your data</h2>
-<p>Uninstall the app or clear its data (Android Settings &gt; Apps &gt; Ciie Legends &gt; Storage) to permanently delete your saved progress.</p>
+<p>Uninstall the app or clear its data (Android Settings &gt; Apps &gt; Ciie Legends &gt; Storage) to permanently delete your saved progress. For data processed by Google, see <a href="https://myaccount.google.com/data-and-privacy">your Google settings</a> and reset the device advertising ID.</p>
 <h2>Changes and contact</h2>
 <p>Any change to this policy will be published on this page. Contact: <a href="mailto:tatooverse.contact@gmail.com">tatooverse.contact@gmail.com</a></p>
 </div>
